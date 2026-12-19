@@ -13,12 +13,12 @@
 <table>
   <tr>
     <td align="center" valign="middle">
-      <a href="https://gitlab.com/perdanga/perdanga-software-solutions" target="_blank">
+      <a href="https://perdangasoftware.github.io/pss-landing" target="_blank">
         <img src="https://raw.githubusercontent.com/PerdangaSoftware/PerdangaSoftware/refs/heads/main/pss.ico" width="48" height="48" alt="Perdanga Software Solutions Logo" />
       </a>
     </td>
     <td valign="middle">
-      <a href="https://gitlab.com/perdanga/perdanga-software-solutions" target="_blank">
+      <a href="https://perdangasoftware.github.io/pss-landing" target="_blank">
         <b>Perdanga Software Solutions - All-in-one PowerShell Toolkit</b>
       </a>
     </td>
