@@ -4,7 +4,7 @@
 
 # Perdanga-Software
 
-Hi, I'm **Roman Zhdanov**. I make small, simple apps. Free for anyone to use.
+I make small, simple apps. Free for anyone to use.
 
 *Perdanga Forever!*
 
