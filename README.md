@@ -4,9 +4,7 @@
 
 # Perdanga-Software
 
-Hi, I'm **Roman Zhdanov**. I make lightweight apps and media tools for Windows.
-
-I build them for myself and share them with anyone who finds them useful.
+Hi, I'm **Roman Zhdanov**. I make small, simple apps. Free for anyone to use.
 
 *Perdanga Forever!*
 
