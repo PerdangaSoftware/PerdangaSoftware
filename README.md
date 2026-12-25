@@ -4,7 +4,7 @@
 
 # Perdanga-Software
 
-I make small, simple apps. Free for anyone to use.
+Crafting custom apps and media tools
 
 *Perdanga Forever!*
 
