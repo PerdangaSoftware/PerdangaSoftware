@@ -33,10 +33,10 @@ Crafting custom apps and media tools
 
 | Project | Description |
 | :--- | :--- |
-| [**Perdanga 11**](https://github.com/PerdangaSoftware/Perdanga11) | Native C++ replacement for the Windows 11 Start Menu with custom tabs and multi file search. |
-| [**Perdanga VSP**](https://github.com/PerdangaSoftware/Perdanga-VSP) | Native C++ media player built with libmpv and D3D11 hardware rendering. |
-| [**Nova-Perdanga**](https://github.com/PerdangaSoftware/Nova-Perdanga) | Minimal, open-source New Tab extension with built-in Wallhaven browsing and an offline local wallpaper library. |
-| [**Perdanga AllShare**](https://github.com/PerdangaSoftware/Perdanga-AllShare) | P2P file sharing platform powered by Flask and Cloudflare Tunnel. |
+| [**Perdanga 11**](https://github.com/PerdangaSoftware/Perdanga11) | Replacement for the Windows 11 Start Menu. |
+| [**Perdanga VSP**](https://github.com/PerdangaSoftware/Perdanga-VSP) | Media player. |
+| [**Nova-Perdanga**](https://github.com/PerdangaSoftware/Nova-Perdanga) | New Tab extension with built-in Wallhaven browsing. |
+| [**Perdanga AllShare**](https://github.com/PerdangaSoftware/Perdanga-AllShare) | P2P file sharing platform. |
 
 ---
 
