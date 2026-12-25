@@ -31,12 +31,32 @@ Crafting custom apps and media tools
 
 ### Projects
 
-| Project | Description |
-| :--- | :--- |
-| [**Perdanga 11**](https://github.com/PerdangaSoftware/Perdanga11) | Replacement for the Windows 11 Start Menu. |
-| [**Perdanga VSP**](https://github.com/PerdangaSoftware/Perdanga-VSP) | Media player. |
-| [**Nova-Perdanga**](https://github.com/PerdangaSoftware/Nova-Perdanga) | New Tab extension with built-in Wallhaven browsing. |
-| [**Perdanga AllShare**](https://github.com/PerdangaSoftware/Perdanga-AllShare) | P2P file sharing platform. |
+<table width="100%">
+  <thead>
+    <tr>
+      <th align="left" width="28%">Project</th>
+      <th align="left">Description</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td valign="middle"><a href="https://github.com/PerdangaSoftware/Perdanga11"><b>Perdanga 11</b></a></td>
+      <td valign="middle">Replacement for the Windows 11 Start Menu.</td>
+    </tr>
+    <tr>
+      <td valign="middle"><a href="https://github.com/PerdangaSoftware/Perdanga-VSP"><b>Perdanga VSP</b></a></td>
+      <td valign="middle">Media player.</td>
+    </tr>
+    <tr>
+      <td valign="middle"><a href="https://github.com/PerdangaSoftware/Nova-Perdanga"><b>Nova-Perdanga</b></a></td>
+      <td valign="middle">New Tab extension with built-in Wallhaven browsing.</td>
+    </tr>
+    <tr>
+      <td valign="middle"><a href="https://github.com/PerdangaSoftware/Perdanga-AllShare"><b>Perdanga AllShare</b></a></td>
+      <td valign="middle">P2P file sharing platform.</td>
+    </tr>
+  </tbody>
+</table>
 
 ---
 
