@@ -55,6 +55,10 @@ Crafting custom apps and media tools
       <td valign="middle"><a href="https://github.com/PerdangaSoftware/Perdanga-AllShare"><b>Perdanga AllShare</b></a></td>
       <td valign="middle">P2P file sharing platform.</td>
     </tr>
+    <tr>
+      <td valign="middle"><a href="https://github.com/PerdangaSoftware/Perdanga-Uninstaller"><b>Perdanga Uninstaller</b></a></td>
+      <td valign="middle">Windows app uninstaller.</td>
+    </tr>
   </tbody>
 </table>
 
