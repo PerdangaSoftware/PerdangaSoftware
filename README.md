@@ -34,7 +34,7 @@ Crafting custom apps and media tools
 <table width="100%">
   <thead>
     <tr>
-      <th align="left" width="28%">Project</th>
+      <th align="left" width="35%" nowrap>Project</th>
       <th align="left">Description</th>
     </tr>
   </thead>
